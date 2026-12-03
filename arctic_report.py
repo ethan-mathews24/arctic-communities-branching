@@ -37,7 +37,9 @@ print()
 
 print('Total number of communities:', len(communities))
 print('Total population:', communities['population'].sum())
-print()
+total_pop = communities['population'].sum()
+print(f'Total population: {total_pop:,}')
+
 
 
 # ---- 3. Countries with the most communities ----
